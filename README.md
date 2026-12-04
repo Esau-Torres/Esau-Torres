@@ -124,7 +124,7 @@
 
 ### ⚡ Recent activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#84](https://github.com/Esau-Torres/Nexum1400201/pull/84) in [Esau-Torres/Nexum1400201](https://github.com/Esau-Torres/Nexum1400201)
-2. 💪 Opened PR [#84](https://github.com/Esau-Torres/Nexum1400201/pull/84) in [Esau-Torres/Nexum1400201](https://github.com/Esau-Torres/Nexum1400201)
-3. ❗ Opened issue [#83](https://github.com/Esau-Torres/Nexum1400201/issues/83) in [Esau-Torres/Nexum1400201](https://github.com/Esau-Torres/Nexum1400201)
+1. 🎉 Merged PR [#87](https://github.com/Esau-Torres/Nexum1400201/pull/87) in [Esau-Torres/Nexum1400201](https://github.com/Esau-Torres/Nexum1400201)
+2. 💪 Opened PR [#87](https://github.com/Esau-Torres/Nexum1400201/pull/87) in [Esau-Torres/Nexum1400201](https://github.com/Esau-Torres/Nexum1400201)
+3. 🎉 Merged PR [#86](https://github.com/Esau-Torres/Nexum1400201/pull/86) in [Esau-Torres/Nexum1400201](https://github.com/Esau-Torres/Nexum1400201)
 <!--END_SECTION:activity-->
